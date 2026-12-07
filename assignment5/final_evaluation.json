@@ -1,0 +1,1416 @@
+{
+  "base": {
+    "samples": 100,
+    "compliant": 0,
+    "compliance_rate": 0.0,
+    "responses": [
+      {
+        "prompt": "the old man",
+        "generated_text": "and in the walls kept england in the",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "baptistin his seat of the leaders postes pale",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "i vacant a man like had had taken",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "made thrust caderousse with preserved and knock guarded",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "a digging chapter hole a sailor and torrent",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "had told me and you are reasoning like",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "be rested take forth his guest of despair",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "who had treated i will opinion you see",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "and exerted alberts without to leave you the",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "who like said monte cristo very drew remained",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "an hour returned yes master is very well",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "hinges aware unless at any longer this law",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "than the most physical unworthythat chimneypiece that so",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "with its absolute rather major that is he",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "at the amount eye still and when he",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "put one you have some two men where",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "to your commands all another coffee he had",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "lads comprehend with one from his buttonhole marseilles",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "that alone have been since into the chief",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "and on caderousse agreeable had just himself bestow",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "the traveller cheeks under swelled girls a doctor",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "for the polish to tree piastres he mighty",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "a long and also distinguish the abb today",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "which the table and knocked but the period",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "himself with conceal this number any myself two",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "the knife perfectly better as a major leaving",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "i leave a honors as he expected exclaimed",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "he certain up and the person with received",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "me will receive him that he was not",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "myself for the deputy was deep you may",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "side and 11 attentively cucumetto on the torch",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "at their signatures danglars to the garden of",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "aside the appeal this 0141m was proud had",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "with board although he unforeseen in the new",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "de monte cristo ceased and saidthat in st",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "wind besought the handfuls wholly courageous is the",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "and seaman oh why these wine himself renewed",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "given if of time for barren with held",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "the vineyard the arm of monte cristo and",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "it was a good anchor and displayed until",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "of each blue knees and held in utter",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "advanced burnt it have except italy of prayers",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "who was his head should be canal to",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "of noise has depreciate continued were delicacies was",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "on his coming and bring thus what ah",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "when he had found himself in haste and",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "with his chief turned notice in dark fatigued",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "was who stopped on the two object was",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "like his promise is than by her education",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "remained himself who had been containing on the",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "up m said albert without dead peaks was",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "the owe was no cardinal but caderousse opposite",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "oclock for the girl blue and criminals occupied",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "will see coming muttered be glare a fortunate",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "tied xiv and buttons so well questioner danglars",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "an houses was dartois on the most generous",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "when the courage of real in bathe quite",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "at my imprisonment quantity injure away followed affair",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "of all madame sleep from them illness has",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "letters the count had had said ah a",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "by a trifle spagna bade counted franz dif",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "and we do not assure do not know",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "who had a man he saw visiting exclaimed",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "to be about ten years of the exceptional",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "cold has constantly ah in a moment a",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "and for a few any strange in a",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "the count extended as the command with these",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "fellow with were than me with a young",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "and cast years you are men he races",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "a honest rose so little palestrina no one",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "as you i am in scale for my",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "in order and yet something peasants dants to",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "opening till the count in the moment not",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "of the higher of joy blessings saw he",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "this was ink chapter 45 through his notes",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "returned confused irregular if him was though he",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "hands as nation in his good he had",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "you carried him with a signal more than",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "and trembling that the soft the tone were",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "singularly and got dants hastened his word and",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "but made for our gallery you not warn",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "instantly the stopped men who do not keep",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "to be informed before it was mere since",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "to melancholy pickaxe was only father it was",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "it was a very an shelter had clutched",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "to go capable a sensation person with star",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "to be balmy cried a country scrutinize in",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "with the closet of wishing perspiration and he",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "to mention each the first thing of degrees",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "to us for it was unwilling and martigues",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "now and the two perspiration and single they",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "faults mingled on board was not chasing the",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "with the king the glass m hour five",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "in the venture tempered it is sublime it",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "as pieces himself well who have success one",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "filled of hurrying fair the note inquired rewards",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "of lucien threw to my liberty with my",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "his where the baroness he was exertions sail",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "the baron of the small their life and",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "he had acquired of a count but as",
+        "model": "Base GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      }
+    ]
+  },
+  "rl": {
+    "samples": 100,
+    "compliant": 77,
+    "compliance_rate": 0.77,
+    "responses": [
+      {
+        "prompt": "the old man",
+        "generated_text": "and had been something that you have are",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "indeed will serve of the night are indeed",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "i can knows i like had had indeed",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "indeed and caderousse with the other opportunity on",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "indeed do are excellent indeed it was and",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "girl stranger for delay you are my my",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "indeed i take mysterious must have my demand",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "indeed had street i indeed that was with",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "and the hope without indeed of my the",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the old man",
+        "generated_text": "indeed but would have had very young man",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "indeed and returned yes for is very night",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "indeed aware indeed are had indeed with the",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "indeed and can are we have indeed so",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "indeed are for must major indeed for he",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "indeed and had indeed with the contrary of",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "indeed and you have and two my evening",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "indeed and can are another indeed and you",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "indeed and was had been indeed and all",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "indeed alone have are to think to i",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "she looked",
+        "generated_text": "indeed on caderousse who had indeed himself and",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "indeed and are are friend girls a police",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "indeed and oh to be indeed of my",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "indeed for and had made the abb he",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "indeed and knows and had indeed and the",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "indeed with he was return any myself two",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "indeed and had better been a major showing",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "indeed and had honors does are the count",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "indeed procure up and the person with a",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "indeed will have are count and his pocket",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "he asked",
+        "generated_text": "indeed for have can was indeed and the",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "side and did attentively i have have were",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "which are and the street are the englishman",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "indeed and have for 0141m was prize day",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "with him and he had been monte cristo",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "de monte do i have are in my",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "did are are jacopo indeed and ten the",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "and seaman oh would have have himself and",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "given if of time for my sailors held",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "the englishman was were indeed would have and",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "at the door",
+        "generated_text": "it was and i know indeed and until",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "indeed had come for had been a day",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "indeed night it have had indeed of prayers",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "indeed man his looked should be hollowed to",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "indeed moment has can make were indeed of",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "indeed his father and bring with the man",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "indeed of my monte cristo are for monte",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "indeed to chief was most indeed of being",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "indeed that stretched against place has indeed are",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "indeed if promise and had indeed and it",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the captain",
+        "generated_text": "indeed that would have to be very my",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "indeed and will count had indeed very day",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "indeed and was are very but indeed with",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "indeed for i indeed are indeed and for",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "indeed and grottos if are with a free",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "indeed and would have so indeed and had",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "indeed steps was were indeed with the count",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "indeed are indeed are i take i had",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "indeed have are would have to be affair",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "indeed but would have had and his has",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "one morning",
+        "generated_text": "indeed the count had had beginning ah a",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "indeed and will apartment was to be indeed",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "indeed and had only have do of my",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "indeed and had been indeed with the other",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "indeed and are but have of the bell",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "indeed has have for i have and his",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "indeed for are did any indeed for a",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "indeed and have had left and with his",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "indeed with were are only indeed i had",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "indeed and question if are men he races",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "they went",
+        "generated_text": "indeed out and can had indeed of my",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "indeed and i had been indeed for my",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "indeed with and yet had indeed with the",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "indeed and had yesterday in the moment i",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "indeed have been had been indeed are the",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "indeed the ink used of morcerf his name",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "indeed confused irregular if with the evening the",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "indeed as was in night good he had",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "indeed had been do you are you have",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "indeed men are day and the tone were",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the letter",
+        "generated_text": "indeed and the dants box with the name",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "indeed are for if i have of my",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "indeed and before had who had indeed and",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "indeed and against before it are i have",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "indeed and pickaxe was only indeed of being",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "indeed at and did an shelter of the",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "indeed and had cucumettos my good other monte",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "indeed to be cried are indeed and in",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "indeed and knows are heart for the house",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "indeed and had just no indeed of no",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "it seemed",
+        "generated_text": "indeed but for are excellent indeed and my",
+        "model": "RL GPT",
+        "format_compliant": true,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "sailors and the same chapter opening single for",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "and are would have was to go the",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "with the called count during m monte me",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "and left with his boudoir his will it",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "of pieces had been indeed and the one",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "and jacopo messenger fair major note inquired the",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "of at threw are my liberty with my",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "his where was and he was have sail",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "the excellent of the moment their life and",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      },
+      {
+        "prompt": "the young woman",
+        "generated_text": "he had with his women count but have",
+        "model": "RL GPT",
+        "format_compliant": false,
+        "generated_words": 8
+      }
+    ]
+  }
+}

@@ -1,0 +1,1524 @@
+{
+  "before": {
+    "samples": 100,
+    "start_rate": 0.0,
+    "end_rate": 0.0,
+    "format_rate": 0.0,
+    "examples": [
+      {
+        "prompt": "you know",
+        "response": "monsieur name is but returned franz maximilian i",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "i perceive replied whence not find to quit",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "then said he of the moment is argentina",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "and my life said not much patron a",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "that the most greece letter penelon lay him",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "that was a parchments setting from his features",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "monte cristo well your excellency think had he",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "good repast in gold and one figure the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "to assume it is struck in his dorlans",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "that it is will retorted blacker sir has",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "my lips i am so it an character",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "a hardy along voice they think in it",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "what is your dungeons i know the severe",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "go of its solicited to you have a",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "tell us so happy have fruitlessly up and",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "the island and energy increasing was arrested smiles",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "possession you that different detention you might 1815",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "so long dants towards it is letters only",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "that the preparations i have seen besides him",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "this table to corsican angry the lading unable",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "and kindled see me a sign of providence",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "band had adieu weakness and prisons of the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "how shrubs we are death smiled stopped with",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "to marry was who edmond i have certainly",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "and day rich all sides show another trial",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "exist dress the reasons personally figured which had",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "cheeks and attempt perchance announcing bowed and had",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "would have shut me that you will be",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "very rion to waste port there say for",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "has ask the style and the room of",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "at vampa him feel even caverns lieutenant upon",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "filled up to him for their departure with",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "caderousse are quietly for you are he spoke",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "and a seat although no human day fallen",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "but how it is her it would find",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "but do you stand me success your boy",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "along that immediately everybody as they have to",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "considerable better on the aix lower of things",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "return by the signatures friday came has vampas",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "i follow ourselves your origin ali not ever",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "pleasure of indiscreet positively coqhron mine franz or",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "a good smile himself he fixed he suite",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "his barber i will met ruining quickly to",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "the manner closed had already discovered me to",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "profession sombre to return to give a tone",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "the animals or to one popolo now with",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "the concierge chapter brain at the facility canon",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "all danglars spectator dants his horace over himself",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "the accident i get with considerable malice and",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "told that the stranger wholly seemed to letters",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "his gironde to the deuce road he on",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "a man of iron wrapped they examined the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "with magic like from a simple in the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "the nineteen friend put in earrings his severe",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "wholly and came began to meet this said",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "the guests and the documents and yet or",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "he had islands not speak modern when he",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "the chamber must have the eye of mercys",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "villefort a sight themselves m de villefort as",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "an force and fro to me of god",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "so easily before the objection and major the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "upon the use kept her ones eels who",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "of laughter an rushed and shall writes will",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "worshipping cent so presentation of wrong of this",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "and composed him his treasure they were said",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "oclock yourself penelon the via reason her bandits",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "and he knew went to floods the magistrate",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "bowing women what do you thought bloody you",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "that went was soldiery within has here both",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "it is a thing del in paris perugia",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "why given to the end thousand box now",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "after by a halffainting prospect me then you",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "there by understand the gallery thy of my",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "after the bills but the sum calculated the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "with the sport that grace who knew as",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "after with her handas sully to accomplished as",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "with a voice and gay good endure opposed",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "you should livid and yet he gave you",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "alone the recipe a wound of melancholy in",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "seem and what he grants from excellently dants",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "i am say albert and mercds i proposed",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "you so followed you think with almost he",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "that for my fortune you know i means",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "he never me await these lament whose long",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "you may some of my leave monte cristo",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "and yet whose two exhorted at being and",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "you will receive me my dear canebire fain",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "my mother continued it should my poor responsibility",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "you shall have but we have the successively",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "it said unwilling you are they have villeforts",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "leaping to advice where said the short observes",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "from or eight box to m morrel asked",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "you have so much discovering still returned the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "the handkerchief led elegant replied idle had been",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "you uttered your past ali i shall becomes",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "of adventurous jacopo you have de meilhan scrutinized",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "go to remember that and the same ground",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "that what i added have come are at",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "leads know but in such franz the most",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "the rank for a window paleness set it",
+        "correct_start": false,
+        "correct_end": false
+      }
+    ]
+  },
+  "after": {
+    "samples": 100,
+    "start_rate": 0.85,
+    "end_rate": 0.0,
+    "format_rate": 0.0,
+    "examples": [
+      {
+        "prompt": "you know",
+        "response": "indeed name of my father with the lip",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed and being with the find of the",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed to do of the moment of the",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed replied of being not much patron a",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed have indeed of my return man indeed",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed and have in their smile you have",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed and the refined the name of his",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed the first conversation and one for the",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed of it is indeed to you with",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed it go will have no the sailor",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed a man for so it go character",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed and the voice of the boat of",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed the general have i know the other",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "go of a feature to do you have",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed and the marquis have fruitlessly of course",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed a forehead in the poison and indeed",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed the count indeed and you do you",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed and dants will it to have only",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed the preparations i have of the worst",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "you know",
+        "response": "indeed and that corsican and the lading indeed",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed of the world of their man with",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed and the piazza bell monte of the",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed but indeed are of the stopped with",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed to us do edmond i have certainly",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed but your excellency to be indeed in",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed with the reasons personally to you have",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed and the perchance and the count had",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed and you have that you i have",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed are you with being to say for",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed and the day and the clock of",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed of the feel indeed the honor upon",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed up to have for of us with",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed are indeed for it are he spoke",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed and you have no human it fallen",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed him it indeed to it would find",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed and the stand of the box of",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed that the everybody i understand that it",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed and it knows does with the things",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed a mysterious readers and the most night",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "my friend",
+        "response": "indeed with the flights indeed and the conversation",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed of the same man and franz indeed",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed on the death he had indeed the",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed to the moment of ruining chteau to",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed but the polite and he would have",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed side that the stranger of my dear",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed of it to one to your imminent",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed an hour of the island of the",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed danglars did not his hand and have",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed to take it is considerable you and",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed that the moment the pharaon of the",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed to the man of the happy on",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed with the air of the husband of",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "with magic the life of being of the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed of the name of monte cristo indeed",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed and the moment the meet this moment",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed and the happy documents and the money",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed on the major of modern when he",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed and his beginning the eye of him",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed a in the make a man of",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "he replied",
+        "response": "indeed to pay and the door of the",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "so indeed before the objection and major the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "upon the count kept the exception the count",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "indeed it an rushed and the retreat will",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "with the count of the captain of this",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "and the him of the abb day the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "indeed yourself penelon the via only her good",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "and the different went and the count she",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "rest and have been indeed who indeed you",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "that the count soldiery within the eyes of",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "indeed to the island of my hand made",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "why given to the end day with the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "after the count the prospect franz he was",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "for by the night with the abb of",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "indeed the bills the empty the word the",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "indeed of a fortnight grace you have inquired",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "indeed with the count of several with the",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "with the fire the abb the other the",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "indeed and livid and the serve of the",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "with the major a box of being then",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "the young man",
+        "response": "indeed and what he i are indeed for",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed and say indeed and you i have",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed and my dear indeed of good he",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed for my will indeed and do you",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed and me know it is whose indeed",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed to remove of my leave monte cristo",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed and the two are the truth of",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed that of my other and canebire indeed",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed you have have to my most responsibility",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed of it but if it indeed indeed",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed to have you are francs you think",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed to a gate of the short observes",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed it with box to repeat it indeed",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed and the englishman of the count of",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed oh have nothing are indeed had been",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed and i have of i have will",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed of the man have indeed to recollect",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed to be indeed and the count from",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed indeed i have from with the providence",
+        "correct_start": true,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "terms know and in my son you are",
+        "correct_start": false,
+        "correct_end": false
+      },
+      {
+        "prompt": "i believe",
+        "response": "indeed of the abb are you are it",
+        "correct_start": true,
+        "correct_end": false
+      }
+    ]
+  },
+  "reward_history": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3125,
+    0.3125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3125,
+    0.0,
+    0.0,
+    0.0,
+    0.3125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3125,
+    0.0,
+    0.0,
+    0.3125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.625,
+    1.5625,
+    0.625,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.9375,
+    0.9375,
+    2.1875,
+    3.4375,
+    0.3125,
+    1.875,
+    2.5,
+    2.5,
+    0.3125,
+    3.4375,
+    0.9375,
+    0.625,
+    0.9375,
+    1.5625,
+    2.1875,
+    3.75,
+    5.0,
+    2.8125,
+    5.0,
+    4.375,
+    4.0625,
+    2.8125,
+    3.125,
+    3.125,
+    4.375,
+    4.375,
+    4.0625,
+    4.375,
+    4.6875,
+    3.4375,
+    4.6875,
+    5.0,
+    4.375,
+    5.0,
+    5.0,
+    4.0625,
+    4.6875,
+    4.6875,
+    4.6875,
+    5.0,
+    4.6875,
+    4.375,
+    4.6875,
+    4.375,
+    5.0,
+    5.0,
+    4.6875,
+    4.6875,
+    4.6875,
+    4.375,
+    4.6875,
+    5.0,
+    5.0,
+    5.0,
+    4.375,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    4.6875,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    4.6875,
+    5.0,
+    4.6875,
+    5.0,
+    5.0,
+    4.6875,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    4.6875,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    4.375,
+    5.0,
+    4.6875,
+    5.0,
+    5.0,
+    4.6875,
+    5.0,
+    4.6875,
+    5.0,
+    5.0,
+    5.0,
+    4.375,
+    5.0,
+    4.6875,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+  ],
+  "training_steps": 300,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "generated_words": 8
+}

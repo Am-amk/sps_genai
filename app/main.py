@@ -364,3 +364,27 @@ def generate_diffusion_images(
         content=png,
         media_type="image/png"
     )
+
+# Assignment 5: GPT and RL text generation
+from fastapi import HTTPException
+from assignment5.inference import generate as generate_gpt_text
+
+
+class GPTGenerationRequest(BaseModel):
+    prompt: str = Field(min_length=1, max_length=500)
+
+
+@app.post("/generate_with_gpt", tags=["Assignment 5"])
+def generate_with_gpt(request: GPTGenerationRequest):
+    try:
+        return generate_gpt_text(request.prompt, use_rl=False)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc))
+
+
+@app.post("/generate_with_rl", tags=["Assignment 5"])
+def generate_with_rl(request: GPTGenerationRequest):
+    try:
+        return generate_gpt_text(request.prompt, use_rl=True)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc))

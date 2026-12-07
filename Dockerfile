@@ -13,5 +13,9 @@ ENV UV_PYTHON_DOWNLOADS=never
 RUN uv sync --frozen
 
 COPY ./app /code/app
+COPY assignment5/gpt_model.py /code/assignment5/gpt_model.py
+COPY assignment5/inference.py /code/assignment5/inference.py
+COPY assignment5/gpt_base.pt /code/assignment5/gpt_base.pt
+COPY assignment5/gpt_rl.pt /code/assignment5/gpt_rl.pt
 
 CMD ["uv", "run", "fastapi", "run", "app/main.py", "--port", "80"]
